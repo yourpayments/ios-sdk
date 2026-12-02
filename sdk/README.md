@@ -41,7 +41,7 @@ SDK работает с Payment Intent API. Описания полей ниже
 Swift Package URL:
 
 ```text
-https://github.com/darkkifir/YPSDK_iOS.git
+https://github.com/yourpayments/ios-sdk.git
 ```
 
 В Xcode выберите `File` -> `Add Package Dependencies`, добавьте URL пакета и подключите product `Yourpayments` к target приложения.
@@ -50,7 +50,7 @@ https://github.com/darkkifir/YPSDK_iOS.git
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/darkkifir/YPSDK_iOS.git", from: "1.0.0")
+    .package(url: "https://github.com/yourpayments/ios-sdk.git", from: "1.0.0")
 ],
 targets: [
     .target(

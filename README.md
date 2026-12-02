@@ -213,7 +213,7 @@ let status = try await intent.waitForResult(opts: WaitForResultOpts(puid: puid))
 Добавьте Swift Package:
 
 ```text
-https://github.com/darkkifir/YPSDK_iOS.git
+https://github.com/yourpayments/ios-sdk.git
 ```
 
 В Xcode выберите `File` -> `Add Package Dependencies`, укажите URL пакета и добавьте product `Yourpayments` в target приложения.
@@ -222,7 +222,7 @@ https://github.com/darkkifir/YPSDK_iOS.git
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/darkkifir/YPSDK_iOS.git", from: "1.0.0")
+    .package(url: "https://github.com/yourpayments/ios-sdk.git", from: "1.0.0")
 ],
 targets: [
     .target(
